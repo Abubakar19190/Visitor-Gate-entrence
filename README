@@ -1,0 +1,31 @@
+"""
+Visitors Gate Pass Management System (single-file Python application)
+
+
+Features:
+- Stores visitor records in an XML file (visitors.xml)
+- Add visitor (name, contact, address, purpose, host, vehicle_no, optional photo path)
+- Check-out visitor (sets exit_time)
+- Search visitors by name, host, date range
+- List current visitors (not checked out)
+- Export records to CSV
+- Optional: generate a simple PDF gate pass if reportlab is installed
+- GUI implemented with Tkinter (forms + list)
+
+
+How to run:
+1. Install optional dependencies if you want extra features:
+pip install pillow reportlab qrcode
+2. Run:
+python visitors_gate_pass.py
+
+
+Notes:
+- The app creates/uses visitors.xml in the same directory.
+- Photos are stored by path (not embedded); you may integrate webcam capture separately.
+
+
+This single-file script aims to be a complete working starter project using XML instead of SQL.
+
+
+"""
